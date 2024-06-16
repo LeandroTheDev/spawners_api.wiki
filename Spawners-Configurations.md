@@ -1,6 +1,6 @@
-torchWillDisableSpawn => if enabled torchs in the side or down the spawner will disable it
-entitiesToSpawn => a list of entities that the spawner will spawn
-lightLevel... => lightLevel1 -> faster, lightLevel2 -> fast, lightLevel3 -> slow, lightLevel4 -> very slow, the number you set in the lightLevel is not the velocity is the current light level to work, for example if you set lightLevel1 to 15, this means a single torch is not enough to make the spawner slow, if you set to 0, this means the spawner will be only the fastest number if theres 0 light sources in the spawner are, if you are very confused you can enable extendeLogs to check the lightLevel of the block
+- torchWillDisableSpawn => if enabled torchs in the side or down the spawner will disable it
+- entitiesToSpawn => a list of entities that the spawner will spawn
+- lightLevel... => lightLevel1 -> faster, lightLevel2 -> fast, lightLevel3 -> slow, lightLevel4 -> very slow, the number you set in the lightLevel is not the velocity is the current light level to work, for example if you set lightLevel1 to 15, this means a single torch is not enough to make the spawner slow, if you set to 0, this means the spawner will be only the fastest number if theres 0 light sources in the spawner are, if you are very confused you can enable extendeLogs to check the lightLevel of the block
 - maxEntitiesSpawnAtOnce => this is the max entities that will spawn in a row even if theres free space
 - ...SpawnMaxDistance => the block distance to spawn, for example xSpawnMaxDistance = 4 xSpawnMaxDistance = 2 xSpawnMaxDistance = 4, this means the spawner will only spawn in area of 4x2x4
 - ...PlayerDistanceToSpawn => the same above but this is for check if any player in the specific area if not will not spawn, the calculation is literally the same as SpawnMaxDistance
