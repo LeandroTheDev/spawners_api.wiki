@@ -17,7 +17,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
 ]
 ```
 - Create the configuration for the spawner in [/assets/customspawner/spawnersapi/config/drifter-normal-customspawner.json](https://github.com/LeandroTheDev/spawners_api/blob/main/Template/assets/spawnersapi/config/drifter-normal-customspawner.json), OBS: the name of the configuration needs to be the SAME as the patch value from previously step
-```
+```json
 {
     "torchWillDisableSpawn": true,
     "entitiesToSpawn": [
@@ -39,7 +39,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
 }
 ```
 - Finally create the translation in [/assets/spawnersapi/lang/en.json](https://github.com/LeandroTheDev/spawners_api/blob/main/Template/assets/spawnersapi/lang/en.json)
-```
+```json
 {
 	"spawnersapi:block-spawner-drifter-normal-customspawner": "Drifter Spawner Custom"
 }
