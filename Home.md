@@ -12,7 +12,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
     "op": "add",
     "path": "/variantgroups/0/states/-",
     "value": "drifter-normal-customspawner",
-    "file": "spawnersapi:blocktypes/spawner.json",
+    "file": "spawnersapi:blocktypes/spawner.json"
   }
 ]
 ```
@@ -27,6 +27,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
     "lightLevel2": 5,
     "lightLevel3": 10,
     "lightLevel4": 15,
+    "maxSpawnedEntities": 20,
     "maxEntitiesSpawnAtOnce": 4,
     "xSpawnMaxDistance": 4,
     "ySpawnMaxDistance": 2,
