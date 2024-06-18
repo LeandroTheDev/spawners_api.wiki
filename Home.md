@@ -20,6 +20,8 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
 ```json
 {
     "torchWillDisableSpawn": true,
+    "spawnOnlyInGround": false,
+    "spawnOnlyWith2Heights": false,
     "entitiesToSpawn": [
         "game:drifter-normal"
     ],
@@ -36,6 +38,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
     "yPlayerDistanceToSpawn": 16,
     "zPlayerDistanceToSpawn": 16,
     "maxChancesToFindAValidBlockToSpawn": 15,
+    "spawnerDrops": [],
     "extendedLogs": false
 }
 ```
