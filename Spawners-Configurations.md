@@ -2,6 +2,7 @@
 - entitiesToSpawn => a list of entities that the spawner will spawn
 - spawnOnlyInGround => if enabled entities will only spawn if theres a valid platform for him to spawn
 - spawnOnlyWith2Heights => entities will only spawn if theres 2 tall blocks for him to spawn, used for spawning entities biggers than 1 block
+- droppable => drop the spawner instead of spawnerDrops
 - lightLevel... => lightLevel1 -> faster, lightLevel2 -> fast, lightLevel3 -> slow, lightLevel4 -> very slow, the number you set in the lightLevel is not the velocity is the current light level to work, for example if you set lightLevel1 to 15, this means a single torch is not enough to make the spawner slow, if you set to 0, this means the spawner will be only the fastest number if theres 0 light sources in the spawner are, if you are very confused you can enable extendeLogs to check the lightLevel of the block
 - maxSpawnedEntities => after spawning this amount of entities the spawner will stop working, will back to work after the entities die or unspawn
 - maxEntitiesSpawnAtOnce => this is the max entities that will spawn in a row even if theres free space
