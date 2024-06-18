@@ -22,6 +22,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
     "torchWillDisableSpawn": true,
     "spawnOnlyInGround": false,
     "spawnOnlyWith2Heights": false,
+    "droppable": false,
     "entitiesToSpawn": [
         "game:drifter-normal"
     ],
