@@ -5,7 +5,7 @@ You can check all spawners configurations [here](https://github.com/LeandroTheDe
 To create a custom spawner you can check the [Template](https://github.com/LeandroTheDev/spawners_api/tree/main/Template) area this is a fully mod creating a simple spawner
 
 ### Step by Step
-- Instanciate the spawner configuration using the Vintage Story patch json system by creating a file in [/assets/customspawner/patches/spawnersapi-blocktypes-spawners.json](https://github.com/LeandroTheDev/spawners_api/blob/main/Template/assets/customspawner/patches/spawnersapi-blocktypes-spawners.json)
+- Instanciate the spawner configuration using the Vintage Story patch json system by creating a file in [/assets/patches/spawnersapi-blocktypes-spawners.json](https://github.com/LeandroTheDev/spawners_api/blob/main/Template/assets/customspawner/patches/spawnersapi-blocktypes-spawners.json)
 ```json
 [
   {
@@ -16,7 +16,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
   }
 ]
 ```
-- Create the configuration for the spawner in [/assets/customspawner/spawnersapi/config/drifter-normal-customspawner.json](https://github.com/LeandroTheDev/spawners_api/blob/main/Template/assets/spawnersapi/config/drifter-normal-customspawner.json), OBS: the name of the configuration needs to be the SAME as the patch value from previously step
+- Create the configuration for the spawner in [/assets/spawnersapi/config/drifter-normal-customspawner.json](https://github.com/LeandroTheDev/spawners_api/blob/main/Template/assets/spawnersapi/config/drifter-normal-customspawner.json), OBS: the name of the configuration needs to be the SAME as the patch value from previously step
 ```json
 {
     "torchWillDisableSpawn": true,
