@@ -4,6 +4,8 @@
 - spawnOnlyWith2Heights => entities will only spawn if theres 2 tall blocks for him to spawn, used for spawning entities biggers than 1 block
 - droppable => drop the spawner instead of spawnerDrops
 - freezeOnAllEntitiesSpawned => when all entities is spawned the timer from the spawner will be freezed, good if your spawner needs to be slower to spawn after killing the entities (i normally use for boss spawner)
+- healthAdditional => entities spawned by this spawner will have this amount of health, 1.0 for normal health 2.0 for double the health 0.5 for half the health...
+- damageAdditional => the same as healthAdditional but with the damage
 - lightLevel... => lightLevel1 -> faster, lightLevel2 -> fast, lightLevel3 -> slow, lightLevel4 -> very slow, the number you set in the lightLevel is not the velocity is the current light level to work, for example if you set lightLevel1 to 15, this means a single torch is not enough to make the spawner slow, if you set to 0, this means the spawner will be only the fastest number if theres 0 light sources in the spawner area, if you are very confused you can enable extendedLogs to check the lightLevel of the block
 - maxSpawnedEntities => after spawning this amount of entities the spawner will stop working, will back to work after the entities die or unspawn
 - maxEntitiesSpawnAtOnce => this is the max entities that will spawn in a row even if theres free space
