@@ -19,19 +19,22 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
 - Create the configuration for the spawner in [/assets/spawnersapi/config/drifter-normal-customspawner.json](https://github.com/LeandroTheDev/spawners_api/blob/main/Template/assets/spawnersapi/config/drifter-normal-customspawner.json), OBS: the name of the configuration needs to be the SAME as the patch value from previously step
 ```json
 {
-    "torchWillDisableSpawn": true,
+    "torchWillDisableSpawn": false,
     "spawnOnlyInGround": false,
     "spawnOnlyWith2Heights": false,
     "droppable": false,
+    "freezeOnAllEntitiesSpawned": false,
+    "healthAdditional": 1.0,
+    "damageAdditional": 1.0,
     "entitiesToSpawn": [
         "game:drifter-normal"
     ],
-    "lightLevel1": 0,
-    "lightLevel2": 5,
-    "lightLevel3": 10,
-    "lightLevel4": 15,
-    "maxSpawnedEntities": 20,
-    "maxEntitiesSpawnAtOnce": 4,
+    "lightLevel1": 10,
+    "lightLevel2": 15,
+    "lightLevel3": 25,
+    "lightLevel4": 30,
+    "maxSpawnedEntities": 1,
+    "maxEntitiesSpawnAtOnce": 1,
     "xSpawnMaxDistance": 4,
     "ySpawnMaxDistance": 2,
     "zSpawnMaxDistance": 4,
