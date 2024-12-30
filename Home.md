@@ -33,7 +33,7 @@ To create a custom spawner you can check the [Template](https://github.com/Leand
     "lightLevel2": 15,
     "lightLevel3": 25,
     "lightLevel4": 30,
-    "maxSpawnedEntities": 1,
+    "maxSpawnedEntities": 3,
     "maxEntitiesSpawnAtOnce": 1,
     "xSpawnMaxDistance": 4,
     "ySpawnMaxDistance": 2,
